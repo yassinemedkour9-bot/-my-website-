@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Valentine 💖</title>
+
+<!-- Romantic Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(180deg,#ff4d6d,#ff8fa3,#ffc2d1);
+  color: white;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+section {
+  padding: 70px 20px;
+}
+
+h1, h2 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 44px;
+  color: #fff0f3;
+}
+
+.card {
+  background: rgba(255,255,255,0.18);
+  padding: 24px;
+  border-radius: 18px;
+  max-width: 720px;
+  margin: auto;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 0 20px rgba(255,255,255,0.2);
+}
+
+.love-text {
+  font-size: 20px;
+  line-height: 1.6;
+  color: #fff;
+}
+
+.highlight {
+  color: #ffe5ec;
+  font-weight: 600;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.gallery img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 18px;
+  margin: 8px;
+  transition: transform .3s, box-shadow .3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 18px white;
+}
+
+button {
+  padding: 14px 22px;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  background: white;
+  color: #ff4d6d;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.quote {
+  font-style: italic;
+  color: #fff0f3;
+  margin-top: 10px;
+}
+
+/* Floating hearts */
+.heart {
+  position: fixed;
+  top: -10px;
+  font-size: 22px;
+  animation: fall linear infinite;
+  pointer-events: none;
+}
+
+@keyframes fall {
+  to { transform: translateY(110vh); }
+}
+
+/* Fade animation */
+.fade {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all .9s;
+}
+
+.fade.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="fade">
+  <h1>💖 Happy Valentine 💖</h1>
+  <div class="card love-text">
+    happy Valentine hbibaa dyaali o zeeen dyaali , kbiiida <3
+    <span class="highlight">katredi kolchy zween</span> bhaal eynik.
+  </div>
+</section>
+
+<!-- LOVE MESSAGE -->
+<section class="fade">
+  <h2>💌 A Special Message</h2>
+  <div class="card love-text">
+    Being around you feels diferent olh ahbiba.  
+    Thank you for your kindness, your time, and your heart m not gonna be a bad prssn anymore.
+    <div class="quote">“Ur my princess.”</div>
+  </div>
+</section>
+<!-- REASONS -->
+<section class="fade">
+  <h2>🌹 Why You’re Wonderful</h2>
+  <div class="card love-text">
+    • Your positive energy ✨<br>
+    • Your words 💬<br>
+    • Your support 🤍<br>
+    • Your smile 😊<br>
+    • The way you make moments special like u🎈
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="fade">
+  <h2>📸 Our Memories</h2>
+  <div class="gallery">
+    <img src="lqhba/imgggggg/IMG_3764.JPG">
+    <img src="lqhba/imgggggg/WhatsApp Image 2026-02-05 at 2.40.43 AM.jpeg">
+    <img src="lqhba/imgggggg/WhatsApp Image 2026-02-05 at 2.41.04 AM.jpeg">
+    <img src="lqhba/imgggggg/WhatsApp Image 2026-02-05 at 2.41.23 AM.jpeg">
+  </div>
+</section>
+
+<!-- LOVE QUOTES -->
+<section class="fade">
+  <h2>💘 lhdra mn lqlb</h2>
+  <div class="card love-text">
+    “hbibaaaaaaa knbghiiiiiiiiiiiiiiiiiiiiiiiiiik”<br><br>
+    “Happiness is sharing moments with someone who cares.”<br><br>
+    “aqeel hajaa dwztha maak khlaatni nhss b chi haja emrni hssit biha qbl”
+  </div>
+</section>
+<div id="surpriseScreen">
+  <div class="surpriseBox">
+    <h2>🎁 A Small Surprise</h2>
+    <button onclick="openSurprise()">Open</button>
+  </div>
+</div>
+<section>
+  <h2>💌 Secret Note</h2>
+  <button onclick="showSecret()">Reveal Message</button>
+  <div id="secretMsg">
+   ur the love of my life .
+    Thank you for being part of my world . because ur my world🌹
+
+  </div>
+</section>
+
+<!-- MUSIC -->
+<section class="fade">
+  <h2>🎵 Our Song</h2>
+  <button onclick="playMusic()">Play Music</button>
+  <audio id="music" src="lqhba/imgggggg/oursong.mp3.mp3"></audio>
+</section>
+<div id="surpriseScreen">
+ 
+
+<script>
+/* Floating hearts */
+function heart() {
+  const h = document.createElement("div");
+  h.className = "heart";
+  h.innerHTML = "💗";
+  h.style.left = Math.random()*100 + "vw";
+  h.style.animationDuration = (3+Math.random()*5)+"s";
+  document.body.appendChild(h);
+  setTimeout(()=>h.remove(),8000);
+}
+setInterval(heart, 350);
+
+/* Fade on scroll */
+const faders = document.querySelectorAll('.fade');
+const obs = new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){ e.target.classList.add('show'); }
+  });
+});
+faders.forEach(el=>obs.observe(el));
+
+/* Music */
+function playMusic(){
+  document.getElementById("music").play();
+}
+function openSurprise(){
+  document.getElementById("surpriseScreen").style.display = "none";
+}
+
+function showSecret(){
+  document.getElementById("secretMsg").style.display = "block";
+  burstHearts();
+}
+
+function burstHearts(){
+  for(let i=0;i<25;i++){
+    const h=document.createElement("div");
+    h.innerHTML="💖";
+    h.style.position="fixed";
+    h.style.left=50+"vw";
+    h.style.top=50+"vh";
+    h.style.fontSize="22px";
+    h.style.transition="all 1s linear";
+    document.body.appendChild(h);
+
+    setTimeout(()=>{
+      h.style.left=(Math.random()*100)+"vw";
+      h.style.top=(Math.random()*100)+"vh";
+      h.style.opacity=0;
+    },50);
+
+    setTimeout(()=>h.remove(),1200);
+  }
+}
+</script>
+
+
+</body>
+</html>
